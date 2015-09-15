@@ -10,7 +10,7 @@ Take the code below:
 </body>
 ```
 
-We have two simple directives. A basic way to declare these directives will be:
+We have two simple directives. The directives are defined below:
 
 ```javascript
 angular.module('philos', [])
@@ -28,3 +28,11 @@ angular.module('philos', [])
 	};
 })
 ```
+
+The result would definitely look something like this:
+
+```
+Philos Brand Philos Menu
+```
+
+Sort of. :-1: 
