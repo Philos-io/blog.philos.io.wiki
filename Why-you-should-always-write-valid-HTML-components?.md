@@ -9,3 +9,22 @@ Take the code below:
 	<philos-menu/>
 </body>
 ```
+
+We have two simple directives. A basic way to declare these directives will be:
+
+```javascript
+angular.module('philos', [])
+
+.directive('philosMenu', function(){
+	return {
+		restrict: 'E',
+		template: 'Philos Menu'
+	};
+})
+.directive('philosBrand', function(){
+	return {
+		restrict: 'E',
+		template: 'Philos Brand'
+	};
+})
+```
