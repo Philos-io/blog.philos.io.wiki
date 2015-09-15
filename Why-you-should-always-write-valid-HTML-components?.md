@@ -35,4 +35,12 @@ The result would definitely look something like this:
 Philos Brand Philos Menu
 ```
 
-Sort of. :-1: 
+Unfortunately, the result rather look like this:
+
+```
+Philos Brand
+```
+
+What happened? Why the menu doesn't show?
+
+The simplest answer is this element (_<philos-brand/>_) isn't a valid HTML5 tag
